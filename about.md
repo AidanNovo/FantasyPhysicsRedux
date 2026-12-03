@@ -9,7 +9,7 @@ dr-rogan-image: https://physics.ku.edu/sites/physics/files/styles/portrait_col_x
 
 Fantasy Physics is a physics outreach project developed at the University of Kansas's [Department of Physics & Astronomy](https://physics.ku.edu/)
 and aimed at getting late high school and early college physics students interested in the cutting edge of experimental
-high energy physics. 
+high-energy physics. 
 
 Inspired by popular card and video games including _Balatro_, _Nubby's Number Factory_, and _Magic: The Gathering_, 
 Fantasy Physics is an [open-source](https://github.com/AidanNovo/FantasyPhysicsRedux) game in which players assemble a 
@@ -63,13 +63,13 @@ email="aidannovo@ku.edu"
 image=aidan_portrait
 content=
 "
-Aidan is a 5th-year undergraduate student at the University of Kansas, dual-majoring in Physics and Classics. 
-He is also a member of the University Honors Program, serves in the student government body for his on-campus housing,
-and works as a research assistant under Dr. Christopher Rogan as part of the University's Experimental High Energy
-Physics group.
+Aidan graduated from the University of Kansas in 2026, dual-majoring in Physics and Classics. 
+He currently works as a research assistant under Dr. Christopher Rogan as part of the University's Experimental High 
+Energy Physics group. During his time at the University of Kansas, he was a member of the University Honors Program and 
+served in the student government body for his on-campus housing.
 <br><br>
-He has served as the primary developer, graphic designer, and creative lead for the Fantasy Physics project since its
-revival in 2024.
+He has served as the primary developer, artist, web designer, and creative lead for the Fantasy Physics project 
+since it was rebooted in 2024.
 "
 %}
 
