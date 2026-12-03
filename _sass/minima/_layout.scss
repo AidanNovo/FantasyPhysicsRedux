@@ -226,7 +226,7 @@
 
 .post-meta {
   font-size: $small-font-size;
-  color: $grey-color;
+  color: #fff;
 }
 
 .post-link {
@@ -398,10 +398,52 @@
   letter-spacing: -1px;
   margin-bottom: 0;
   flex-shrink: 1;
+  position: relative; // allow absolute-positioned splash badge
 
   &,
   &:visited {
     color: $text-color;
+  }
+
+  .splash-badge {
+    position: absolute;
+    top: -1.5em;
+    right: -7.5em;
+    transform: rotate(11deg);
+    transform-origin: center;
+    //background: #ffef6b; // sticker-like yellow
+    color: #ffef6b;
+    font-family: monospace;
+    font-weight: 700;
+    @include relative-font-size(1.5);
+    text-decoration: underline 2px;
+    padding: 0.15em 0.45em;
+    //border-radius: 6px;
+    //box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    //border: 2px solid rgba(0,0,0,0.2);
+    //white-space: nowrap;
+    z-index: 2;
+    letter-spacing: 0.3px;
+  }
+  .splash-badge:hover {
+    color: #fff;
+    @include relative-font-size(1.6)
+  }
+}
+
+@media (max-width: 755px) {
+  .homepage-site-title {
+    .splash-badge {
+      top: -1.5em;
+      right: -5em;
+      //transform: rotate(6deg);
+      @include relative-font-size(1);
+      padding: 0.1em 0.35em;
+      //border-width: 1px;
+    }
+    .splash-badge:hover {
+      @include relative-font-size(1.1)
+    }
   }
 }
 

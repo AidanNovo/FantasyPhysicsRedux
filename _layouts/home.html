@@ -18,6 +18,12 @@
               <img src="{{ '/assets/fp_logo.svg' | relative_url }}" alt="logo" class="homepage-site-icon">
               <h1 class="homepage-site-title">
                   <span style="color:#bdb8ff">Fantasy</span> <span style="color:#eab3ff">Physics</span>
+                  {%- assign splash = page.splash_text | default: site.splash_text -%}
+                  {%- if splash and splash != '' -%}
+                  <a href="update/2026/12/03/diegetic-data-update.html">
+                      <span class="splash-badge">{{ splash }}</span>
+                  </a>
+                  {%- endif -%}
               </h1>
 
               </div>
