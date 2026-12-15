@@ -27,7 +27,7 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://aidannovo.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: jekyllrb
 github_username: AidanNovo
-splash_text: Major Update Dec. 15th!
+splash_text: Major Update Dec. 20th!
 header_pages:
   - cards.md
   - glossary.md

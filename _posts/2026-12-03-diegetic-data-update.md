@@ -7,7 +7,7 @@ categories:  update
 
 Happy holidays! 
 
-As we wrap up the year, we're happy to announce that on December 15th we'll be releasing a major update 
+As we wrap up the year, we're happy to announce that on December 20th we'll be releasing a major update 
 on the way to the 1.0 release! This update will focus on **improving the user interface**, adding **more depth** to existing 
 cards, and, most importantly, adding the first iteration of our new **data analysis stage**!
 
@@ -37,10 +37,13 @@ Analysis stage--to refine that data into useful observations. Merge low-value se
 primary particles through a variety of reconstruction techniques! Match neutrinos into flavor triplet sets for bonus oscillation
 analysis points! Separate signal from background with energy cuts and watch your efficiency soar!
 
-This system will not be implemented in its final form in this update, but we're excited to start refining this new element, and
-hope to have many more improvements moving forwards.
+This system will not be implemented in its final form in this update (as part of the game's beta, most systems are 
+necessarily a work-in progress), but we're excited to start refining this new element, and hope to have many more 
+improvements moving forwards.
 
 #### **Other Updates**
 
 A few smaller updates may come out along the way as we polish up rough edges, so stay tuned! And as always, thank you for 
 being part of this project. Go do some physics!
+
+_Note: The release date for this update was originally the 15th, but was moved to the 20th due to time constraints._
