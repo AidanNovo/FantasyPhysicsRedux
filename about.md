@@ -80,7 +80,7 @@ email="ptrevarrow@ku.edu"
 image=paige_portrait
 content=
 "
-Paige Trevarrow is a 3rd-year graduate student at the University of Kansas. She is a member of Dr. Maria Brigida Brunetti's
+Paige Trevarrow is a 4th-year graduate student at the University of Kansas. She is a member of Dr. Maria Brigida Brunetti's
 research group and works with the DUNE collaboration. She is also serving as an officer of the Graduate Student Organization
 in the physics department at KU. 
 <br><br>
